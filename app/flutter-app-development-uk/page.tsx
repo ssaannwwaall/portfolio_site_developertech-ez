@@ -5,7 +5,7 @@ import { Breadcrumbs } from "@/components/structured-data"
 export const metadata: Metadata = {
   title: "Flutter App Development Company UK",
   description:
-    "Flutter app development for UK businesses. We built dispatch and guard monitoring systems running daily for UK operators. GDPR aware architecture, UK hours, fixed scope. Free consultation.",
+    "Flutter app development for UK businesses. Dispatch and guard monitoring systems running daily for UK operators. GDPR aware, UK hours, fixed scope.",
   keywords: ["Flutter App Development UK", "Mobile App Development Company UK", "Software Development Company UK", "Taxi Dispatch Software UK", "Guard Monitoring Software UK", "App Developers UK", "Flutter Agency London"],
   alternates: { canonical: "/flutter-app-development-uk" },
   openGraph: {
@@ -58,6 +58,11 @@ const config: LocationConfig = {
     ["What happens after the app launches?", "Thirty days of support is included on every project, covering fixes and adjustments. Beyond that most UK clients move to a monthly retainer for feature development and platform maintenance, but you are not committed to it."],
   ],
   close: "British clients tend to want the practical detail before the sales conversation, which suits us. Here is how engagements actually run.",
+  related: [
+    ["Hire Flutter developers", "/hire-flutter-developers", "What you get, how the team plugs in, and what it costs per month."],
+    ["Is a Flutter migration worth it?", "/blog/native-to-flutter-migration-worth-it", "An honest look at when rewriting in Flutter pays for itself and when it does not."],
+    ["Taxi dispatch software", "/taxi-dispatch-software", "A dispatch platform running daily operations for a UK operator."],
+  ],
 }
 
 export default function Page() {

@@ -5,7 +5,7 @@ import { Breadcrumbs } from "@/components/structured-data"
 export const metadata: Metadata = {
   title: "Mobile App Development Company Dubai UAE",
   description:
-    "Mobile app and enterprise software development for Dubai and UAE businesses. Flutter apps, dispatch systems, booking platforms with Arabic RTL support and local payment integration.",
+    "Mobile and enterprise software for Dubai and UAE businesses. Flutter apps, dispatch and booking platforms with Arabic RTL and local payments.",
   keywords: ["Mobile App Development Dubai", "App Development Company UAE", "Software Development Company Dubai", "Flutter Developers Dubai", "Taxi Dispatch Software UAE", "Booking App Development Dubai", "Arabic App Development"],
   alternates: { canonical: "/mobile-app-development-dubai" },
   openGraph: {
@@ -58,6 +58,11 @@ const config: LocationConfig = {
     ["Can you maintain the app after launch?", "Yes. Thirty days of support is included, and most UAE clients continue on a monthly retainer for feature work and platform updates."],
   ],
   close: "Gulf projects tend to have tight timelines, so here is exactly how an engagement runs before you ask.",
+  related: [
+    ["Taxi dispatch software", "/taxi-dispatch-software", "The dispatch platform behind daily operations for operators in the UK and the Gulf."],
+    ["Hire Flutter developers", "/hire-flutter-developers", "Flutter engineers who have shipped apps now running commercially, not practice builds."],
+    ["Offshore development, explained", "/offshore-software-development-company", "What you give up by hiring outside the Emirates, and what you do not."],
+  ],
 }
 
 export default function Page() {

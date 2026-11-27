@@ -3,9 +3,9 @@ import { LocationPage, type LocationConfig } from "@/components/location-page"
 import { Breadcrumbs } from "@/components/structured-data"
 
 export const metadata: Metadata = {
-  title: "Software Development Company for USA Clients",
+  title: "Software Development Company USA",
   description:
-    "Software development for US startups and businesses. Flutter apps, AI platforms and SaaS. One US client returned for four projects. 5.0 across 59 verified reviews. Honest estimates.",
+    "Software development for US startups and businesses. Flutter apps, AI platforms and SaaS. One US client returned for four projects.",
   keywords: ["Software Development Company USA", "Flutter App Developers USA", "Offshore Software Development USA", "Mobile App Development Company USA", "AI Development Company USA", "SaaS Development USA", "MVP Development USA"],
   alternates: { canonical: "/software-development-company-usa" },
   openGraph: {
@@ -58,6 +58,11 @@ const config: LocationConfig = {
     ["Can you work under our existing contract or MSA?", "Yes. We are happy to work under your paperwork rather than insisting on ours. Send it across and we will review and sign."],
   ],
   close: "American engagements tend to move quickly, so here is the practical detail upfront rather than three emails in.",
+  related: [
+    ["Software development in New York", "/software-development-company-new-york", "Fintech interfaces, portfolio dashboards and compliance aware architecture for New York firms."],
+    ["Software development in Chicago", "/software-development-company-chicago", "Logistics platforms, legacy modernisation and operations dashboards for Chicago companies."],
+    ["Offshore development, explained", "/offshore-software-development-company", "What a team outside the US actually costs you, set against a local hire."],
+  ],
 }
 
 export default function Page() {

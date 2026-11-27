@@ -3,9 +3,9 @@ import { LocationPage, type LocationConfig } from "@/components/location-page"
 import { Breadcrumbs } from "@/components/structured-data"
 
 export const metadata: Metadata = {
-  title: "Hardware and Connected Product App Development in Austin",
+  title: "Connected Product App Development Austin",
   description:
-    "App development for Austin hardware and connected product companies. Device companion apps, telematics, IoT dashboards and consumer mobile, built by a team with five years of GPS and device work.",
+    "App development for Austin hardware and connected product companies. Device companion apps, telematics, IoT dashboards and consumer mobile.",
   keywords: [
     "hardware app development Austin",
     "IoT app development Austin",
@@ -65,6 +65,11 @@ const config: LocationConfig = {
     ["What references can we check?", "Fifty nine verified reviews at 5.0 on Fiverr, including a US client who returned for four separate projects. The profile is public and linked throughout this site."],
   ],
   close: "Hardware timelines are unforgiving and founders hate wasted meetings, so here is the practical detail upfront.",
+  related: [
+    ["Working with US clients", "/software-development-company-usa", "Our wider US practice, and how a Texas project fits into it."],
+    ["Guard monitoring software", "/guard-monitoring-software", "GPS verified checkpoints and device work, the same engineering a connected product needs."],
+    ["Software development in Chicago", "/software-development-company-chicago", "Operations and logistics systems for the industrial Midwest."],
+  ],
 }
 
 export default function Page() {

@@ -26,6 +26,10 @@ export interface LocationConfig {
   faqs: Array<[string, string]>
   /** Closing paragraph */
   close: string
+  /** contextual links out to related pages, [label, href, one line of why].
+   *  Sitewide footer links are boilerplate and carry little weight; these sit
+   *  in the page body, where they actually pass topical relevance. */
+  related?: Array<[string, string, string]>
 }
 
 export function LocationPage({ c }: { c: LocationConfig }) {
@@ -133,6 +137,27 @@ export function LocationPage({ c }: { c: LocationConfig }) {
           </div>
         </div>
       </section>
+
+      {/* Related work and markets */}
+      {c.related && c.related.length > 0 && (
+        <section className="section">
+          <div className="wrap">
+            <Rise><div className="eyebrow">Related</div></Rise>
+            <MaskHeading text="Where to look next." italic={2} />
+            <div className="rel-grid" style={{ marginTop: 44 }}>
+              {c.related.map(([label, href, why], i) => (
+                <Rise key={href} delay={i * 0.07}>
+                  <Link href={href} className="rel-card">
+                    <span className="rel-t">{label}</span>
+                    <span className="rel-d">{why}</span>
+                    <span className="rel-a">Read on <span className="arrow">→</span></span>
+                  </Link>
+                </Rise>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* FAQs */}
       <section className="section" style={{ background: "var(--paper2)" }}>

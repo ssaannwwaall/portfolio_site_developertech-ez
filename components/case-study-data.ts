@@ -21,6 +21,8 @@ export interface CaseStudy {
   /** where it landed, in 2 paragraphs */
   outcome: string[]
   faqs: Array<[string, string]>
+  /** contextual links out, [label, href, why] */
+  related?: Array<[string, string, string]>
   /** fills the media slot where we hold no screenshot. Must carry information
    *  of its own: the body beside it already states the client and the type. */
   panel?: { label: string; chips: string[] }
@@ -85,6 +87,11 @@ export const CASE_STUDIES: CaseStudy[] = [
       ["Can it connect to attendance, payroll or biometric systems?", "In most cases yes, provided the other system exposes a way in. We would look at what you already run before proposing anything, because replacing a working attendance system is rarely the cheapest route to the result you want."],
       ["What does a platform like this take to build?", "It depends almost entirely on how many record types you need and how complicated the approval chain is. The fastest way to an honest answer is a call where you describe how the department works now. We will tell you what is straightforward, what is not, and what it should cost."],
     ],
+    related: [
+      ["Guard monitoring software", "/guard-monitoring-software", "GPS verified checkpoints, incident reporting and client dashboards for security operations."],
+      ["Why patrols fail without signal", "/blog/guard-patrol-app-offline-mode", "What breaks in a patrol app when the phone has no bars, and how offline mode should work."],
+      ["Public sector and US work", "/software-development-company-usa", "How engagements run where procurement and named approvers are part of the timeline."],
+    ],
     images: [
       ["/khuzdar-guards.webp", "The guard registry, searchable and sortable with paging. Personnel details are blurred in this screenshot."],
       ["/khuzdar-record.webp", "The guard record, covering posting, training and medical particulars in one form."],
@@ -94,9 +101,9 @@ export const CASE_STUDIES: CaseStudy[] = [
     shot: "/khuzdar-guards.webp",
     lead: "/khuzdar-guards.webp",
     meta: {
-      title: "Khuzdar Levies Force Guard Management System",
+      title: "Khuzdar Levies Force Guard Management",
       description:
-        "Case study: a guard management platform for a district levies force in Balochistan. Personnel records, wing structure, supervisor oversight, special duty assignment, commendations and disciplinary history in one system.",
+        "A guard management platform for a district levies force. Personnel records, wing structure, special duty assignment and disciplinary history in one system.",
       keywords: [
         "Guard Management System",
         "Law Enforcement Software",
@@ -157,6 +164,11 @@ export const CASE_STUDIES: CaseStudy[] = [
       ["Can you add multiple languages?", "Yes, and it is far cheaper to plan for at the start than to retrofit. If an organisation is recruiting across countries, that question is worth settling before the structure is built rather than after."],
       ["Can you take over a site somebody else built?", "Often, yes. We would audit it first and tell you honestly whether it is worth keeping. Sometimes the right advice is to inherit and improve, and sometimes it is to rebuild, and we will say which one we think it is before you commit."],
     ],
+    related: [
+      ["Working with European clients", "/software-development-europe", "GDPR aware architecture and EU data residency for organisations operating across borders."],
+      ["What we build", "/services", "Mobile, web, SaaS and AI work, and how we pick the tool to fit the client."],
+      ["Offshore development, explained", "/offshore-software-development-company", "What an offshore team costs, and where it goes wrong."],
+    ],
     shot: "/jamgo-programmes.webp",
     images: [
       ["/jamgo-hero.webp", "The homepage. Programmes, partners and intakes all sit a click from here."],
@@ -165,9 +177,9 @@ export const CASE_STUDIES: CaseStudy[] = [
     link: "https://jamgocee.com",
     ll: "Visit site",
     meta: {
-      title: "Jamgo-Cee Learning International Education Platform",
+      title: "Jamgo-Cee Learning Education Platform",
       description:
-        "Case study: a multi programme platform for an international education organisation running WFUNA Model UN delegations, study abroad pathways, STEM programmes and student exchange with partner institutions.",
+        "A multi programme platform for an international education organisation running Model UN, study abroad, STEM and student exchange with partner institutions.",
       keywords: [
         "Education Website Development",
         "Study Abroad Website",

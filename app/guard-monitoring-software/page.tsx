@@ -3,7 +3,7 @@ import { LocationPage, type LocationConfig } from "@/components/location-page"
 import { Breadcrumbs } from "@/components/structured-data"
 
 export const metadata: Metadata = {
-  title: "Guard Monitoring and Patrol Management Software",
+  title: "Guard Monitoring and Patrol Software",
   description:
     "Guard patrol management software with GPS verified checkpoints, incident reporting and client dashboards. Over a thousand installs, used daily by UK security firms.",
   keywords: ["Guard Monitoring Software", "Patrol Management System", "Security Guard Tracking App", "Security Management Software", "Incident Reporting Software", "Guard Tour System", "Lone Worker Safety App"],
@@ -58,6 +58,11 @@ const config: LocationConfig = {
     ["What about lone worker safety requirements?", "Check in timers, missed check in escalation and duress alerts are supported, with escalation paths you define according to your own policy."],
   ],
   close: "Security software succeeds or fails on whether guards will use it. Here is how we approach that.",
+  related: [
+    ["Khuzdar Levies Force", "/work/khuzdar-levies-force", "A guard management system built for a district levies force, from roster to discipline record."],
+    ["Why patrols fail without signal", "/blog/guard-patrol-app-offline-mode", "What breaks in a patrol app when the phone has no bars, and how offline mode should work."],
+    ["Connected product work in Austin", "/software-development-company-austin", "Device companion apps and telematics, the same GPS engineering."],
+  ],
 }
 
 export default function Page() {

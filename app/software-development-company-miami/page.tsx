@@ -3,9 +3,9 @@ import { LocationPage, type LocationConfig } from "@/components/location-page"
 import { Breadcrumbs } from "@/components/structured-data"
 
 export const metadata: Metadata = {
-  title: "Freight and Logistics Software Development in Miami",
+  title: "Logistics Software Development Miami",
   description:
-    "Software development for Miami logistics, trade and hospitality businesses. Dispatch systems, fleet tracking, bilingual apps and booking platforms built for cross border operations.",
+    "Software for Miami logistics, trade and hospitality. Dispatch systems, fleet tracking, bilingual apps and booking platforms for cross border work.",
   keywords: [
     "freight software development Miami",
     "logistics software development Miami",
@@ -65,6 +65,11 @@ const config: LocationConfig = {
     ["How quickly can a project start?", "We are currently taking on new work. After a discovery call we typically return a scoped brief within forty eight hours and can begin shortly after approval."],
   ],
   close: "Freight software is judged on whether the load gets paid for, so here is the practical detail upfront.",
+  related: [
+    ["Working with US clients", "/software-development-company-usa", "What a US engagement covers, from written scope through to handover."],
+    ["Taxi dispatch software", "/taxi-dispatch-software", "Dispatch, fleet tracking and automated earnings reporting."],
+    ["Offshore development, explained", "/offshore-software-development-company", "Why a team outside the US can be cheaper without being worse, and when it is not."],
+  ],
 }
 
 export default function Page() {

@@ -5,6 +5,7 @@ import { MaskHeading, Rise } from "@/components/mask-heading"
 export const metadata: Metadata = {
   title: "About",
   description: "DevelopersTech is an engineering team led by Sanwal Khan, with five years of Flutter, backend and enterprise software delivery.",
+  alternates: { canonical: "/about" },
 }
 
 const SKILLS = [

@@ -5,7 +5,7 @@ import { Breadcrumbs } from "@/components/structured-data"
 export const metadata: Metadata = {
   title: "Software Development Company Malaysia",
   description:
-    "Software house services for Malaysian businesses. Flutter apps, web platforms, SaaS and AI integration. Close timezone, multi language support, enterprise standards at regional rates.",
+    "Software house services for Malaysian businesses. Flutter apps, web platforms, SaaS and AI. Close timezone, multi language, regional rates.",
   keywords: ["Software Development Company Malaysia", "Mobile App Development Malaysia", "Software House Malaysia", "Flutter Developers Malaysia", "Web Development Company Malaysia", "SaaS Development Malaysia", "App Developer Kuala Lumpur"],
   alternates: { canonical: "/software-development-malaysia" },
   openGraph: {
@@ -58,6 +58,11 @@ const config: LocationConfig = {
     ["Can you help if we already have a development team?", "Yes. We work alongside internal teams on specific components, or provide additional capacity during a push. It does not have to be all or nothing."],
   ],
   close: "Southeast Asian engagements benefit from the timezone overlap, and here is how that plays out in practice.",
+  related: [
+    ["Offshore development, explained", "/offshore-software-development-company", "How a team in this timezone works with clients eight hours away."],
+    ["Hire Flutter developers", "/hire-flutter-developers", "What a dedicated Flutter engineer costs per month, and how they join your team."],
+    ["Mobile app development in Dubai", "/mobile-app-development-dubai", "Flutter apps, booking platforms and RTL support across the Gulf."],
+  ],
 }
 
 export default function Page() {

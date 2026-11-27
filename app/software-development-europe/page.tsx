@@ -5,7 +5,7 @@ import { Breadcrumbs } from "@/components/structured-data"
 export const metadata: Metadata = {
   title: "Software Development Company for Europe",
   description:
-    "Software development for European businesses. Flutter apps, SaaS and AI with GDPR aware architecture and EU data residency. Our German client returned for four projects.",
+    "Software for European businesses. Flutter apps, SaaS and AI with GDPR aware architecture and EU data residency. Our German client returned four times.",
   keywords: ["Software Development Company Europe", "Flutter App Development Europe", "Offshore Software Development Europe", "GDPR Compliant Software Development", "Mobile App Development Germany", "SaaS Development Europe", "EU Data Residency"],
   alternates: { canonical: "/software-development-europe" },
   openGraph: {
@@ -58,6 +58,11 @@ const config: LocationConfig = {
     ["Do you offer long term maintenance?", "Yes. Thirty days of support is included on every project, and several European clients have continued with monthly retainers across multiple years."],
   ],
   close: "European procurement tends to ask detailed questions early, which we appreciate. Here are the answers upfront.",
+  related: [
+    ["Flutter development in the UK", "/flutter-app-development-uk", "Dispatch and monitoring systems running daily for UK operators."],
+    ["Offshore development, explained", "/offshore-software-development-company", "What an engineering team outside the EU costs, and the risks worth pricing in."],
+    ["Jamgo-Cee Learning", "/work/jamgo-cee", "An education organisation running programmes in several countries from one platform."],
+  ],
 }
 
 export default function Page() {

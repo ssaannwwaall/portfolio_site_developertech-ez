@@ -5,7 +5,7 @@ import { Breadcrumbs } from "@/components/structured-data"
 export const metadata: Metadata = {
   title: "Taxi Dispatch Software Development",
   description:
-    "Custom taxi dispatch software with real time job allocation, GPS driver tracking and automated earnings reporting. Our dispatch platform runs daily operations for a UK operator.",
+    "Custom taxi dispatch software with real time job allocation, GPS driver tracking and earnings reporting. Running daily for a UK operator.",
   keywords: ["Taxi Dispatch Software", "Taxi Booking App Development", "Ride Hailing App Development", "Fleet Management Software", "Chauffeur Booking Software", "Dispatch System Development", "Private Hire Software"],
   alternates: { canonical: "/taxi-dispatch-software" },
   openGraph: {
@@ -58,6 +58,11 @@ const config: LocationConfig = {
     ["What happens if something breaks during a shift?", "Dispatch failures are operational emergencies, not support tickets. Retainer clients have direct escalation, because a system that stops at 6pm on a Friday cannot wait until Monday."],
   ],
   close: "Dispatch is operational software, so the practical questions matter more than the feature list. Here is how we handle them.",
+  related: [
+    ["Why the map lies when GPS drops", "/blog/gps-signal-loss-taxi-dispatch", "What actually happens to a dispatch map when a driver loses signal, and how to handle it."],
+    ["Mobile app development in Dubai", "/mobile-app-development-dubai", "Booking and dispatch work across the Gulf, including Arabic RTL and local payments."],
+    ["Software development in Chicago", "/software-development-company-chicago", "Logistics and operations platforms for US fleets."],
+  ],
 }
 
 export default function Page() {

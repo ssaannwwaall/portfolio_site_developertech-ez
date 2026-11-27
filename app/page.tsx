@@ -9,9 +9,9 @@ import { ClientsMap } from "@/components/clients-map"
 import { CtaSection } from "@/components/cta-section"
 
 export const metadata: Metadata = {
-  title: "DevelopersTech | Flutter, AI and Enterprise Software Development Company",
+  title: "Flutter and AI Software Development Company | DevelopersTech",
   description:
-    "We are an engineering studio building Flutter apps, AI platforms and enterprise systems for clients across the UK, USA, UAE, Malaysia and Europe. Five star rated, 59 verified reviews.",
+    "An engineering studio building Flutter apps, AI platforms and enterprise systems for clients across the UK, USA, UAE, Malaysia and Europe.",
   alternates: { canonical: "/" },
 }
 

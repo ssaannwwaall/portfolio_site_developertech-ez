@@ -6,6 +6,7 @@ import { MaskHeading, Rise } from "@/components/mask-heading"
 export const metadata: Metadata = {
   title: "Work",
   description: "Projects delivered by DevelopersTech. Flutter apps, taxi dispatch systems, guard monitoring platforms and AI products in production.",
+  alternates: { canonical: "/portfolio" },
 }
 
 export default function PortfolioPage() {

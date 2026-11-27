@@ -3,9 +3,9 @@ import { LocationPage, type LocationConfig } from "@/components/location-page"
 import { Breadcrumbs } from "@/components/structured-data"
 
 export const metadata: Metadata = {
-  title: "Software Development Company for New York FinTech",
+  title: "FinTech Software Development New York",
   description:
-    "Software development for New York fintech and financial services firms. Trading interfaces, portfolio dashboards, real time market data and compliance ready architecture.",
+    "Software for New York fintech and financial services firms. Trading interfaces, portfolio dashboards, market data and compliance ready builds.",
   keywords: [
     "fintech software development New York",
     "financial software development company NYC",
@@ -65,6 +65,11 @@ const config: LocationConfig = {
     ["What does a fintech project typically cost?", "It depends on scope, and anyone quoting before understanding the data sources and compliance requirements is guessing. You receive a written breakdown after the discovery call."],
   ],
   close: "Financial software has a lower tolerance for ambiguity than most projects, so here is the practical detail in advance.",
+  related: [
+    ["Working with US clients", "/software-development-company-usa", "How US engagements run outside the five boroughs, and what the paperwork looks like."],
+    ["Hire Flutter developers", "/hire-flutter-developers", "Engineers with production Flutter apps in daily commercial use, not training projects."],
+    ["Offshore development, explained", "/offshore-software-development-company", "What offshore costs, what it does not, and where it goes wrong."],
+  ],
 }
 
 export default function Page() {

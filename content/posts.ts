@@ -25,9 +25,9 @@ export const POSTS: Post[] = [
   {
     slug: "native-to-flutter-migration-worth-it",
     title: "We cut maintenance cost by 40% migrating to Flutter. Here is when not to.",
-    metaTitle: "Native to Flutter Migration: When It Is Worth It and When It Is Not",
+    metaTitle: "Native to Flutter Migration: Worth It?",
     description:
-      "A native Android to Flutter migration cut our maintenance cost by roughly 40%. The honest account of where that saving came from, and the projects where migrating would have been the wrong call.",
+      "A native Android to Flutter migration cut maintenance cost by roughly 40%. Where that saving came from, and when migrating is the wrong call.",
     keywords: [
       "native to Flutter migration",
       "should I migrate to Flutter",
@@ -103,9 +103,9 @@ export const POSTS: Post[] = [
   {
     slug: "gps-signal-loss-taxi-dispatch",
     title: "The map is lying to you: GPS signal loss in dispatch systems",
-    metaTitle: "GPS Signal Loss in Taxi Dispatch Software: Why the Map Lies",
+    metaTitle: "GPS Signal Loss in Taxi Dispatch Software",
     description:
-      "Dispatch maps show drivers where they last were, not where they are. Here is why that gap causes bad job allocation, and how to build a system that admits when it does not know.",
+      "Dispatch maps show drivers where they last were, not where they are. Why that gap causes bad job allocation, and how to build around it.",
     keywords: [
       "GPS signal loss dispatch",
       "taxi dispatch software GPS accuracy",
@@ -171,9 +171,9 @@ export const POSTS: Post[] = [
   {
     slug: "guard-patrol-app-offline-mode",
     title: "Why your guard patrol app stops working in a basement, and what to do about it",
-    metaTitle: "Guard Patrol App Offline Mode: Why Patrols Fail Without Signal",
+    metaTitle: "Guard Patrol App Offline Mode Explained",
     description:
-      "Most guard patrol apps lose checkpoint scans in basements, stairwells and remote sites. Here is why it happens, what it costs security firms, and how offline first architecture fixes it.",
+      "Guard patrol apps lose checkpoint scans in basements and remote sites. Why it happens, what it costs security firms, and how offline first fixes it.",
     keywords: [
       "guard patrol app offline mode",
       "patrol management system offline",

@@ -5,7 +5,7 @@ import { Breadcrumbs } from "@/components/structured-data"
 export const metadata: Metadata = {
   title: "Offshore Software Development Company",
   description:
-    "An offshore software development team with products in daily commercial use across the UK, UAE and Europe. Fixed scope, written estimates, full code ownership, 5.0 from 59 reviews.",
+    "An offshore development team with products in daily commercial use across the UK, UAE and Europe. Fixed scope, written estimates, code ownership.",
   keywords: [
     "offshore software development company",
     "offshore development team",
@@ -65,6 +65,14 @@ const config: LocationConfig = {
     ["How do you price work?", "Fixed price for defined scope, monthly retainer for ongoing capacity. Either way you receive a written breakdown with line items before work begins, not a range."],
   ],
   close: "Offshore works when the process is deliberate, so here is exactly how ours is structured.",
+  related: [
+    ["Working with US clients", "/software-development-company-usa", "Contracts, invoicing and overlap hours across the United States."],
+    ["Working with European clients", "/software-development-europe", "GDPR aware architecture and EU data residency."],
+    ["Hire Flutter developers", "/hire-flutter-developers", "Engineers with production apps in daily commercial use."],
+    ["Software development in Malaysia", "/software-development-malaysia", "A Southeast Asian base, close to Gulf and APAC working hours."],
+    ["Mobile app development in Dubai", "/mobile-app-development-dubai", "How Gulf engagements run, including RTL and local payment work."],
+    ["Flutter development in the UK", "/flutter-app-development-uk", "Our longest running market, and the systems still in daily use there."],
+  ],
 }
 
 export default function Page() {

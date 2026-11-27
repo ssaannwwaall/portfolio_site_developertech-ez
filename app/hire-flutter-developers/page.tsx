@@ -5,7 +5,7 @@ import { Breadcrumbs } from "@/components/structured-data"
 export const metadata: Metadata = {
   title: "Hire Flutter Developers",
   description:
-    "Hire Flutter developers with five years of production experience. Apps in daily commercial use across the UK and UAE. 5.0 from 59 verified reviews, repeat clients, full code ownership.",
+    "Hire Flutter developers with five years of production experience. Apps in daily commercial use across the UK and UAE. Full code ownership.",
   keywords: [
     "hire flutter developers",
     "hire flutter app developers",
@@ -65,6 +65,11 @@ const config: LocationConfig = {
     ["How do you handle apps that need to work offline?", "Local first storage with a background sync queue, capture timestamps preserved, and idempotent uploads so retries do not create duplicates. We have shipped this pattern in production."],
   ],
   close: "Hiring a development team is mostly a question of what happens when things go wrong, so here is how we work.",
+  related: [
+    ["Flutter development in the UK", "/flutter-app-development-uk", "How we work with UK businesses, including hours, contracts and GDPR."],
+    ["Is a Flutter migration worth it?", "/blog/native-to-flutter-migration-worth-it", "When rewriting in Flutter pays for itself, and when staying native is cheaper."],
+    ["Offshore development, explained", "/offshore-software-development-company", "Where a remote engineer sits in your org chart, and what it saves."],
+  ],
 }
 
 export default function Page() {

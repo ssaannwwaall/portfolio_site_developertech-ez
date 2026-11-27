@@ -38,13 +38,11 @@ export function StructuredData() {
           { "@type": "Country", name: "Germany" },
           { "@type": "Country", name: "India" },
         ],
-        aggregateRating: {
-          "@type": "AggregateRating",
-          ratingValue: "5.0",
-          reviewCount: "59",
-          bestRating: "5",
-          worstRating: "1",
-        },
+        // No aggregateRating here on purpose. Google does not allow self
+        // serving ratings on Organization markup, and the rating has to be
+        // visible on the page carrying it. The 5.0 from 59 reviews lives on
+        // Fiverr, about gigs rather than this company, so claiming it here
+        // risked a spammy structured markup action for no gain.
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Software development services",

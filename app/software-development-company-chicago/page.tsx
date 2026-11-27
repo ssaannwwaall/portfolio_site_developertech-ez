@@ -3,9 +3,9 @@ import { LocationPage, type LocationConfig } from "@/components/location-page"
 import { Breadcrumbs } from "@/components/structured-data"
 
 export const metadata: Metadata = {
-  title: "Enterprise Software Development for Chicago Companies",
+  title: "Enterprise Software Development Chicago",
   description:
-    "Enterprise software and logistics systems for Chicago businesses. Legacy modernisation, dispatch platforms, operations dashboards and workforce software built for daily commercial use.",
+    "Enterprise software and logistics systems for Chicago businesses. Legacy modernisation, dispatch platforms and operations dashboards.",
   keywords: [
     "enterprise software development Chicago",
     "legacy system modernization Chicago",
@@ -65,6 +65,11 @@ const config: LocationConfig = {
     ["What does an enterprise project cost?", "It depends entirely on scope. After a discovery call you receive a written breakdown with line items and a phased plan, not a range."],
   ],
   close: "Operational software is judged on whether the day runs, so here is how engagements are structured.",
+  related: [
+    ["Working with US clients", "/software-development-company-usa", "The national picture: what we build for US companies and on what terms."],
+    ["Taxi dispatch software", "/taxi-dispatch-software", "Real time job allocation and driver tracking, running daily for a UK operator."],
+    ["Software development in Miami", "/software-development-company-miami", "Freight, trade and cross border logistics on the other end of the route."],
+  ],
 }
 
 export default function Page() {
