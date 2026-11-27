@@ -219,6 +219,9 @@ input, textarea, select { font-family: inherit; }
 
 @media (max-width: 980px) {
   .flag-row { grid-template-columns: 1fr; gap: 28px; }
+  /* A panel full of chips needs more height than 16:11 gives at phone width,
+     so let it size to its content rather than clipping the last rows. */
+  .flag-media.is-panel { aspect-ratio: auto; }
 }
 @media (max-width: 520px) {
   .flag-stats { gap: 24px; }

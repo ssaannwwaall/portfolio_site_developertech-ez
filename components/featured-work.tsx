@@ -16,12 +16,17 @@ function FlagshipRow({ c, i }: { c: CaseStudy; i: number }) {
   return (
     <div ref={rise} className="rise flag-row" style={{ transitionDelay: `${i * 0.1}s` }}>
       <Link href={`/work/${c.slug}`} className="flag-media-link" aria-label={`Read the ${c.client} case study`}>
-        <div ref={par} data-view className="media flag-media">
-          <div data-parallax style={{ position: "absolute", inset: 0, willChange: "transform" }}>
-            {c.shot
-              ? <Image src={c.shot} alt={`${c.client} platform`} fill sizes="(max-width:980px) 100vw, 56vw" style={{ objectFit: "cover" }} />
-              : <TypePanel label={c.clientType} title={c.client} chips={c.highlights} tone={tone} />}
-          </div>
+        <div ref={par} data-view className={`media flag-media${c.shot ? "" : " is-panel"}`}>
+          {c.shot ? (
+            /* Parallax scales its child by 1.1, which is fine for a photo. */
+            <div data-parallax style={{ position: "absolute", inset: 0, willChange: "transform" }}>
+              <Image src={c.shot} alt={`${c.client} platform`} fill sizes="(max-width:980px) 100vw, 56vw" style={{ objectFit: "cover" }} />
+            </div>
+          ) : (
+            /* Panels sit outside the parallax wrapper: that 1.1 scale would push
+               their text past the padding and clip it at the edges. */
+            <TypePanel label={c.panel?.label} chips={c.panel?.chips ?? c.highlights} tone={tone} />
+          )}
         </div>
       </Link>
 

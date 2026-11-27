@@ -14,11 +14,14 @@ export function WorkCard({ w, i = 0 }: { w: any; i?: number }) {
   return (
     <div ref={rise} className="rise" style={{ transitionDelay: `${i * 0.09}s` }}>
       <div ref={par} data-view className="media" style={{ position: "relative", aspectRatio: "16/11", marginBottom: 20 }}>
-        <div data-parallax style={{ position: "absolute", inset: 0, willChange: "transform" }}>
-          {w.img
-            ? <Image src={w.img} alt={w.t} fill sizes="(max-width:900px) 100vw, 46vw" style={{ objectFit: "cover" }} />
-            : <TypePanel chips={w.stack} tone={w.tone} />}
-        </div>
+        {w.img ? (
+          <div data-parallax style={{ position: "absolute", inset: 0, willChange: "transform" }}>
+            <Image src={w.img} alt={w.t} fill sizes="(max-width:900px) 100vw, 46vw" style={{ objectFit: "cover" }} />
+          </div>
+        ) : (
+          /* Outside the parallax wrapper: its 1.1 scale would clip the text. */
+          <TypePanel chips={w.stack} tone={w.tone} />
+        )}
         <div className="media-overlay" />
         <div style={{ position: "absolute", left: 24, bottom: 22, right: 24, display: "flex", justifyContent: "space-between", alignItems: "flex-end", gap: 12 }}>
           <div>

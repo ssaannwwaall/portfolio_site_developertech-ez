@@ -21,6 +21,9 @@ export interface CaseStudy {
   /** where it landed, in 2 paragraphs */
   outcome: string[]
   faqs: Array<[string, string]>
+  /** fills the media slot where we hold no screenshot. Must carry information
+   *  of its own: the body beside it already states the client and the type. */
+  panel?: { label: string; chips: string[] }
   /** screenshots, [src, caption]. Omitted until real ones exist. */
   images?: Array<[string, string]>
   /** lead image for the flagship band. Falls back to a typographic panel. */
@@ -150,6 +153,19 @@ export const CASE_STUDIES: CaseStudy[] = [
       ["Can you add multiple languages?", "Yes, and it is far cheaper to plan for at the start than to retrofit. If an organisation is recruiting across countries, that question is worth settling before the structure is built rather than after."],
       ["Can you take over a site somebody else built?", "Often, yes. We would audit it first and tell you honestly whether it is worth keeping. Sometimes the right advice is to inherit and improve, and sometimes it is to rebuild, and we will say which one we think it is before you commit."],
     ],
+    panel: {
+      label: "Programmes on the platform",
+      chips: [
+        "WFUNA Model UN",
+        "Study Abroad Fairs",
+        "Student Exchange",
+        "STEM and STEAM",
+        "Summer Programmes",
+        "Industrial and Leadership Training",
+        "Academic Counselling",
+        "Institutional Partnerships",
+      ],
+    },
     link: "https://jamgocee.com",
     ll: "Visit site",
     meta: {
