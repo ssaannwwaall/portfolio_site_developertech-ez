@@ -6,6 +6,7 @@ import { ProjectsSection } from "@/components/projects-section"
 import { NumbersSection } from "@/components/numbers-section"
 import { AboutSection } from "@/components/about-section"
 import { ClientsMap } from "@/components/clients-map"
+import { ClientQuotes } from "@/components/client-quotes"
 import { CtaSection } from "@/components/cta-section"
 
 export const metadata: Metadata = {
@@ -27,6 +28,7 @@ export default function HomePage() {
         <NumbersSection />
         <AboutSection />
         <ClientsMap />
+        <ClientQuotes />
         <CtaSection />
       </div>
     </main>
