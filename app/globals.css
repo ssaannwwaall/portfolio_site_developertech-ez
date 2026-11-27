@@ -164,6 +164,8 @@ input, textarea, select { font-family: inherit; }
 .foot-link:hover { color: rgba(251,250,248,.9); }
 .work-link { opacity: 0; transform: translateY(8px); transition: all .45s cubic-bezier(.16,1,.3,1); }
 .media:hover .work-link { opacity: 1; transform: translateY(0); }
+/* Touch devices never hover, so keep the links visible and tappable there */
+@media (hover: none) { .work-link { opacity: 1; transform: none; } }
 
 /* Page grids */
 .pf-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; }
@@ -192,6 +194,60 @@ input, textarea, select { font-family: inherit; }
 }
 @media (max-width: 620px) {
   .loc-services { grid-template-columns: 1fr; }
+}
+
+/* ─── Flagship band on the home page ─── */
+.flag-row { display: grid; grid-template-columns: 1.25fr 1fr; gap: 54px; align-items: center; }
+.flag-media-link { display: block; text-decoration: none; }
+.flag-media { position: relative; aspect-ratio: 16 / 11; }
+.flag-tag {
+  font-size: 11px; letter-spacing: .15em; text-transform: uppercase;
+  color: var(--accent); margin-bottom: 14px;
+}
+.flag-title {
+  font-size: clamp(27px, 2.8vw, 38px); line-height: 1.1; letter-spacing: -.035em;
+  font-weight: 500; color: var(--ink); margin-bottom: 16px;
+}
+.flag-sum { font-size: 15.5px; line-height: 1.78; color: var(--body); }
+.flag-stats {
+  display: flex; gap: 38px; flex-wrap: wrap; margin: 30px 0; padding: 24px 0;
+  border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+}
+.flag-stat-v { font-size: 25px; font-weight: 500; letter-spacing: -.03em; color: var(--ink); margin-bottom: 4px; }
+.flag-stat-l { font-size: 12.5px; color: var(--light); max-width: 130px; line-height: 1.5; }
+.flag-links { display: flex; gap: 12px; flex-wrap: wrap; }
+
+@media (max-width: 980px) {
+  .flag-row { grid-template-columns: 1fr; gap: 28px; }
+}
+@media (max-width: 520px) {
+  .flag-stats { gap: 24px; }
+}
+
+/* ─── Case study pages ─── */
+.cs-stats {
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px;
+  border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 34px 0;
+}
+.cs-stat-v {
+  font-size: clamp(28px, 3vw, 40px); font-weight: 500; letter-spacing: -.035em;
+  color: var(--ink); line-height: 1.05; margin-bottom: 8px;
+}
+.cs-stat-l { font-size: 13px; line-height: 1.55; color: var(--light); }
+.cs-mod {
+  display: grid; grid-template-columns: 70px 1fr 1.45fr; gap: 36px;
+  padding: 34px 0; border-top: 1px solid var(--line); align-items: start;
+}
+.cs-mod-n { font-size: 13px; color: var(--accent); font-weight: 500; padding-top: 3px; }
+.cs-mod-t { font-size: 20px; font-weight: 500; color: var(--ink); letter-spacing: -.02em; line-height: 1.3; }
+.cs-mod-d { font-size: 15px; line-height: 1.78; color: var(--body); }
+.cs-shots { display: grid; grid-template-columns: 1fr 1fr; gap: 34px; }
+
+@media (max-width: 980px) {
+  .cs-stats { grid-template-columns: 1fr 1fr; gap: 26px; }
+  .cs-mod { grid-template-columns: 1fr; gap: 10px; padding: 28px 0; }
+  .cs-mod-n { padding-top: 0; }
+  .cs-shots { grid-template-columns: 1fr; gap: 30px; }
 }
 
 /* ─── Blog index rows ─── */

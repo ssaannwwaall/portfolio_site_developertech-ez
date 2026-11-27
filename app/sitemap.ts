@@ -25,6 +25,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ["/software-development-company-austin",  0.8, "monthly"],
     ["/software-development-company-chicago", 0.8, "monthly"],
     ["/software-development-company-miami",   0.8, "monthly"],
+    ["/work/khuzdar-levies-force",            0.9, "monthly"],
+    ["/work/jamgo-cee",                       0.8, "monthly"],
   ]
   const staticPages = pages.map(([path, priority, changeFrequency]) => ({
     url: `${BASE}${path}`,

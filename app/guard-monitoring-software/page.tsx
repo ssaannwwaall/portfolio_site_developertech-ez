@@ -41,7 +41,7 @@ const config: LocationConfig = {
     ["Incident and evidence management", "Structured incident capture with photographs, notes, location and timestamps, retained in a form that holds up when it is needed."],
     ["Lone worker safety features", "Check in timers, missed check in escalation and duress alerts for guards working sites alone, with defined escalation paths."],
   ],
-  workIds: ["softpatrol"],
+  workIds: ["softpatrol", "khuzdar"],
   working: [
     ["White label or custom build", "We can brand Softpatrol for your firm, or build a custom system around your specific operating procedures if they differ substantially."],
     ["Guard adoption is the real risk", "Software guards resent will be worked around. We design for a guard mid shift in bad weather with one free hand, not for a demo in an office."],

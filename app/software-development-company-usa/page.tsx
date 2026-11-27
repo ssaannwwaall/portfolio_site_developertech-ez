@@ -41,7 +41,7 @@ const config: LocationConfig = {
     ["Web applications on Next.js", "Marketing sites, product dashboards and customer portals built for speed, search visibility and Core Web Vitals scores that hold up."],
     ["Fractional engineering support", "Ongoing development capacity for teams without a full time engineer. Monthly retainer, predictable cost, no hiring process."],
   ],
-  workIds: ["ai", "jamgo", "fitness"],
+  workIds: ["khuzdar", "jamgo", "ai"],
   working: [
     ["Timezone and communication", "We schedule calls in your morning or evening and work asynchronously between them. Weekly builds land on staging so you can review progress on your own schedule rather than waiting for a status call."],
     ["Contracts and payment", "Standard written agreements, invoiced in USD. We can work under your MSA or provide our own. NDAs signed before project discussion whenever you prefer."],

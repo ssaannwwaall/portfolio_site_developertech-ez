@@ -1,4 +1,38 @@
-export const WORK = [
+export interface WorkItem {
+  id: string
+  t: string
+  cat: string
+  /** omit when we hold no real screenshot; the card falls back to a TypePanel */
+  img?: string
+  alt?: string
+  tone: string
+  d: string
+  metric: string
+  stack: string[]
+  /** external link shown on the card */
+  link?: string
+  /** label for that link */
+  ll?: string
+  /** promoted to the flagship band on the home page */
+  flagship?: boolean
+  /** internal case study route */
+  href?: string
+}
+
+export const WORK: WorkItem[] = [
+  { id:"khuzdar", t:"Khuzdar Levies Force", cat:"Government · Public Safety",
+    img:"/khuzdar-guards.webp", alt:"/khuzdar-record.webp", tone:"#101722",
+    d:"Guard management system for a district levies force in Balochistan. Personnel records, wing structure, supervisor oversight, special duty assignment and a full rewards and discipline trail in one place.",
+    metric:"Government deployment", stack:["Web Platform","Role Based Access","Records Management"],
+    flagship:true, href:"/work/khuzdar-levies-force" },
+  // No screenshot of the live site yet, so the card renders a TypePanel rather
+  // than borrowing an unrelated stock image. Add img once a real one exists.
+  { id:"jamgo", t:"Jamgo-Cee Learning", cat:"International Education",
+    tone:"#2A3B47",
+    d:"Programme platform for an international education organisation running Model UN, study abroad, STEM and exchange pathways with partner universities across borders.",
+    metric:"Seven programme streams", stack:["WordPress","Elementor","Responsive Build"],
+    link:"https://jamgocee.com", ll:"Visit site",
+    flagship:true, href:"/work/jamgo-cee" },
   { id:"softpatrol", t:"Softpatrol", cat:"Security Operations",
     img:"/softpatrol-dashboard.webp", alt:"/softpatrol-tracking.webp", tone:"#1B2F3E",
     d:"Guard patrol platform with live GPS tracking, patrol scheduling and incident reporting. Deployed to security firms across the UK.",
@@ -8,11 +42,6 @@ export const WORK = [
     img:"/tbms-dashboard.webp", alt:"/tbms-jobs.webp", tone:"#233240",
     d:"Taxi dispatch system for a UK operator. Real time job allocation, driver management and automated earnings reporting.",
     metric:"Live in UK operations", stack:["Flutter","WebSockets","Payments"] },
-  { id:"jamgo", t:"JAMGO-CEE", cat:"Web Platform",
-    img:"/task-management-dashboard.png", alt:"/analytics-reports-screen.png", tone:"#2A3B47",
-    d:"Full stack web platform for an international client with a focus on performance and organic search visibility.",
-    metric:"Live in production", stack:["Next.js","Node.js","Postgres"],
-    link:"https://jamgocee.com", ll:"Visit site" },
   { id:"ai", t:"AI Support Platform", cat:"Artificial Intelligence",
     img:"/social-reviews-ratings.png", alt:"/team-collaboration-interface.png", tone:"#141F29",
     d:"Multi tenant AI assistant with custom knowledge bases, conversation memory and multi channel deployment.",

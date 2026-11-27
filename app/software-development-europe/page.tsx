@@ -41,7 +41,7 @@ const config: LocationConfig = {
     ["System modernisation", "Migrating ageing applications to maintainable architectures. We audit first and give an honest recommendation, which is sometimes to keep what you have."],
     ["Long term maintenance partnerships", "Ongoing development relationships rather than one off builds. Several European clients have worked with us across multiple years and projects."],
   ],
-  workIds: ["jamgo", "ai", "softpatrol"],
+  workIds: ["jamgo", "khuzdar", "softpatrol"],
   working: [
     ["Overlapping working hours", "Our day covers most of the European working day. Questions raised in your morning are answered the same day rather than waiting until tomorrow."],
     ["Contracts and invoicing", "Written agreements invoiced in EUR, GBP or USD. We are comfortable working under your procurement paperwork, including NDAs signed before project discussion."],

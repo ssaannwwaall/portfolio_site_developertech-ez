@@ -1,6 +1,7 @@
 import type { Metadata } from "next"
 import { HeroSection } from "@/components/hero-section"
 import { ServicesSection } from "@/components/services-section"
+import { FeaturedWork } from "@/components/featured-work"
 import { ProjectsSection } from "@/components/projects-section"
 import { NumbersSection } from "@/components/numbers-section"
 import { AboutSection } from "@/components/about-section"
@@ -21,6 +22,7 @@ export default function HomePage() {
       {/* Everything below slides over the pinned hero */}
       <div style={{ position: "relative", zIndex: 1, background: "var(--paper)", boxShadow: "0 -30px 60px rgba(14,27,38,.06)" }}>
         <ServicesSection />
+        <FeaturedWork />
         <ProjectsSection />
         <NumbersSection />
         <AboutSection />

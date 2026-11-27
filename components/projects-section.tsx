@@ -18,7 +18,7 @@ export function ProjectsSection() {
           </Link>
         </div>
         <div className="work-grid">
-          {WORK.slice(0, 4).map((w, i) => <WorkCard key={w.id} w={w} i={i} />)}
+          {WORK.filter(w => !w.flagship).slice(0, 4).map((w, i) => <WorkCard key={w.id} w={w} i={i} />)}
         </div>
       </div>
       <style jsx>{`
