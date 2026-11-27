@@ -227,6 +227,19 @@ input, textarea, select { font-family: inherit; }
   .flag-stats { gap: 24px; }
 }
 
+/* ─── Track record ─── */
+.rec-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.rec-card {
+  height: 100%; padding: 30px 26px 26px; border: 1px solid var(--line);
+  background: var(--paper); display: flex; flex-direction: column; gap: 6px;
+}
+.rec-v { font-size: clamp(30px, 3vw, 40px); font-weight: 500; letter-spacing: -.04em; color: var(--ink); line-height: 1.05; }
+.rec-l { font-size: 13px; color: var(--accent); margin-bottom: 10px; }
+.rec-d { font-size: 14.5px; line-height: 1.7; color: var(--body); }
+
+@media (max-width: 1000px) { .rec-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px)  { .rec-grid { grid-template-columns: 1fr; } }
+
 /* ─── Client quotes ─── */
 .quote-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
 .quote-card {
