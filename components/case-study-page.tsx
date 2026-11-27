@@ -40,13 +40,15 @@ export function CaseStudyPage({ c }: { c: CaseStudy }) {
         </div>
       </section>
 
-      {/* Lead image */}
-      {c.shot && (
+      {/* Lead image. Deliberately not falling back to `shot`: this runs the
+          full width of the page, so it is only worth showing where a shot of
+          that resolution exists. */}
+      {c.lead && (
         <section style={{ paddingBottom: 20 }}>
           <div className="wrap">
             <Rise>
               <div className="media" style={{ position: "relative", aspectRatio: "16/10" }}>
-                <Image src={c.shot} alt={`${c.client} platform`} fill priority sizes="100vw" style={{ objectFit: "cover" }} />
+                <Image src={c.lead} alt={`${c.client} platform`} fill priority sizes="100vw" style={{ objectFit: "cover" }} />
               </div>
             </Rise>
           </div>
@@ -120,7 +122,7 @@ export function CaseStudyPage({ c }: { c: CaseStudy }) {
         <section className="section" style={{ background: "var(--paper2)" }}>
           <div className="wrap">
             <Rise><div className="eyebrow">Screens</div></Rise>
-            <MaskHeading text="The system as it runs." italic={2} />
+            <MaskHeading text="A closer look." italic={2} />
             <div className="cs-shots" style={{ marginTop: 46 }}>
               {c.images.map(([src, cap], i) => (
                 <Rise key={src} delay={i * 0.07}>

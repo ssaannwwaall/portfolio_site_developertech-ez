@@ -28,6 +28,9 @@ export interface CaseStudy {
   images?: Array<[string, string]>
   /** lead image for the flagship band. Falls back to a typographic panel. */
   shot?: string
+  /** hero image at the top of the case study, when a different shot suits it
+   *  better than the one used on the cards. Defaults to shot. */
+  lead?: string
   link?: string
   ll?: string
   meta: { title: string; description: string; keywords: string[] }
@@ -89,6 +92,7 @@ export const CASE_STUDIES: CaseStudy[] = [
       ["/khuzdar-discipline.webp", "Disciplinary entries, with restricted comments kept separate from the general description."],
     ],
     shot: "/khuzdar-guards.webp",
+    lead: "/khuzdar-guards.webp",
     meta: {
       title: "Khuzdar Levies Force Guard Management System",
       description:
@@ -153,19 +157,11 @@ export const CASE_STUDIES: CaseStudy[] = [
       ["Can you add multiple languages?", "Yes, and it is far cheaper to plan for at the start than to retrofit. If an organisation is recruiting across countries, that question is worth settling before the structure is built rather than after."],
       ["Can you take over a site somebody else built?", "Often, yes. We would audit it first and tell you honestly whether it is worth keeping. Sometimes the right advice is to inherit and improve, and sometimes it is to rebuild, and we will say which one we think it is before you commit."],
     ],
-    panel: {
-      label: "Programmes on the platform",
-      chips: [
-        "WFUNA Model UN",
-        "Study Abroad Fairs",
-        "Student Exchange",
-        "STEM and STEAM",
-        "Summer Programmes",
-        "Industrial and Leadership Training",
-        "Academic Counselling",
-        "Institutional Partnerships",
-      ],
-    },
+    shot: "/jamgo-programmes.webp",
+    images: [
+      ["/jamgo-hero.webp", "The homepage. Programmes, partners and intakes all sit a click from here."],
+      ["/jamgo-programmes.webp", "Featured programmes, each opening onto a page written for the students who enrol in it."],
+    ],
     link: "https://jamgocee.com",
     ll: "Visit site",
     meta: {

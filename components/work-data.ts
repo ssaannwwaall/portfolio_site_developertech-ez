@@ -25,10 +25,8 @@ export const WORK: WorkItem[] = [
     d:"Guard management system for a district levies force in Balochistan. Personnel records, wing structure, supervisor oversight, special duty assignment and a full rewards and discipline trail in one place.",
     metric:"Government deployment", stack:["Web Platform","Role Based Access","Records Management"],
     flagship:true, href:"/work/khuzdar-levies-force" },
-  // No screenshot of the live site yet, so the card renders a TypePanel rather
-  // than borrowing an unrelated stock image. Add img once a real one exists.
   { id:"jamgo", t:"Jamgo-Cee Learning", cat:"International Education",
-    tone:"#2A3B47",
+    img:"/jamgo-programmes.webp", alt:"/jamgo-hero.webp", tone:"#2A3B47",
     d:"Programme platform for an international education organisation running Model UN, study abroad, STEM and exchange pathways with partner universities across borders.",
     metric:"Seven programme streams", stack:["WordPress","Elementor","Responsive Build"],
     link:"https://jamgocee.com", ll:"Visit site",
